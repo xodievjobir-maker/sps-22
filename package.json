@@ -1,0 +1,15 @@
+{
+  "name": "war-word-battle",
+  "version": "8.8.6",
+  "private": true,
+  "description": "War Word Battle V8.8.6 — reasoning AI opponent, premium flashcards, real daily tasks, earned achievements",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
